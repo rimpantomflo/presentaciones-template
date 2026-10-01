@@ -4,6 +4,8 @@ Base reutilizable para crear una presentación por repositorio. Escribe el conte
 
 Versión inicial: **1.0.0**. `TEMPLATE_VERSION` identifica la base de cada presentación.
 
+**Empieza aquí:** [Guía paso a paso: de la plantilla a una presentación nueva](GUIA-PASO-A-PASO.md). Incluye creación del repo, escritura del guion, imágenes y datos, generación, commits y entrega offline.
+
 ## Generar y abrir
 
 Desde la carpeta del repositorio, en Windows PowerShell 5.1 o PowerShell 7:
