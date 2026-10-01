@@ -1,0 +1,7 @@
+/index.html
+/index_standalone.html
+/export/
+/.review/
+.DS_Store
+Thumbs.db
+*.backup

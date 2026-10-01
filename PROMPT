@@ -1,0 +1,10 @@
+Prepara mi presentación usando este repositorio.
+
+1. Lee README.md, agent-format.md, guion.md y template.html.
+2. Actualiza guion.md con el contenido solicitado, sin inventar datos, resultados ni referencias.
+3. Usa únicamente los componentes y opciones documentados. Separa cada slide con ---.
+4. Conserva los originales de imágenes y datos en image/ y data/; usa rutas relativas.
+5. Ejecuta scripts/build-presentation.ps1 para generar index.html. Para la entrega offline genera también index_standalone.html con -Standalone.
+6. Comprueba que las imágenes, gráficos y datos usados existen y que la salida abre correctamente.
+
+El guion de origen es la fuente de verdad. Evita editar el HTML generado: el siguiente build lo sustituye. El aspecto común se modifica en template.html. Conserva TEMPLATE_VERSION en los repositorios creados desde esta plantilla.

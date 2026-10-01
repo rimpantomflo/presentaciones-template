@@ -1,0 +1,4 @@
+{
+  "Spain": { "val": 12, "underdiag": 25, "delay": "1 año", "stages": [40, 25, 20, 10, 5] },
+  "France": { "val": 10, "underdiag": 20, "delay": "8 meses", "stages": [45, 25, 15, 10, 5] }
+}

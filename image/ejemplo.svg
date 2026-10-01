@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-labelledby="title desc">
+  <title id="title">Del dato a la decisión</title>
+  <desc id="desc">Tres cajas conectadas: dato, análisis y decisión.</desc>
+  <rect width="640" height="240" rx="18" fill="#fff5f5"/>
+  <g fill="#ffffff" stroke="#6e1d1d" stroke-width="3">
+    <rect x="30" y="75" width="160" height="90" rx="14"/>
+    <rect x="240" y="75" width="160" height="90" rx="14"/>
+    <rect x="450" y="75" width="160" height="90" rx="14"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="4" fill="none">
+    <path d="M195 120h35m-10-10 10 10-10 10M405 120h35m-10-10 10 10-10 10"/>
+  </g>
+  <g fill="#6e1d1d" font-family="Segoe UI, sans-serif" font-size="25" text-anchor="middle">
+    <text x="110" y="129">Dato</text><text x="320" y="129">Análisis</text><text x="530" y="129">Decisión</text>
+  </g>
+</svg>
